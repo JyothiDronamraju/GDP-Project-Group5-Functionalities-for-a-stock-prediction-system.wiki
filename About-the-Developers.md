@@ -30,3 +30,14 @@ _Full-Stack Competence: Experienced in end-to-end web development, from front-en
 _Innovative Problem Solving: Enthusiastic about finding innovative solutions to real-world problems through software development, with a particular focus on creative and efficient problem-solving._
 
 _User-Centric Development: Interested in creating user-friendly interfaces and enhancing the overall user experience, indicating a passion for developing applications that prioritize usability and design._
+
+### GitHub Username: _kelifakc16_
+
+### GitHub Profile: _https://github.com/kelifakc16_
+
+### Strengths:
+_ As a front-end developer, my strengths include proficiency in HTML, CSS, JavaScript, React JS along with a keen eye for design and user experience._
+
+### Interests:
+_Enjoy creating interfaces that prioritize the end-user, focusing on usability and a positive user experience._
+_Participating in developer communities, attending conferences, and staying connected with the broader tech community._
