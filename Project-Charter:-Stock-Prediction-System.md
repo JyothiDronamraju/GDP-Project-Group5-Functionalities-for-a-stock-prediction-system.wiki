@@ -10,4 +10,6 @@ _The stock market is inherently volatile, making it challenging for investors to
 
 _For a detailed rundown of the required functionality, please refer to our [Functional Requirements Document](link-to-functional-requirements)._
 
+# Link to Project Charter
 
+[Project Charter](link-to-project-charter)
