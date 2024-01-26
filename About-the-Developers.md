@@ -40,3 +40,16 @@ _As a front-end developer, my strengths include proficiency in HTML, CSS, JavaSc
 ### Interests:
 _Enjoy creating interfaces that prioritize the end-user, focusing on usability and a positive user experience._
 _Participating in developer communities, attending conferences, and staying connected with the broader tech community._
+
+### GitHub Username: _Vamshi Krishna Gunnala_
+
+### GitHub Profile: _https://github.com/VamshiKrishna8888_
+
+### Strengths:
+_Proficient in Java._
+_Full-Stack Competence: Experienced in end-to-end web development, from front-end technologies like HTML, CSS, and JavaScript to back-end with MySQL  databases, reflecting a comprehensive skill set in software development._
+
+### Interests:
+_User-Centric Development: Interested in creating user-friendly interfaces and enhancing the overall user experience, indicating a passion for developing applications that prioritize usability and design._
+
+
