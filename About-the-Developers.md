@@ -37,7 +37,6 @@ _User-Centric Development: Interested in creating user-friendly interfaces and e
 
 ### Strengths:
 _As a front-end developer, my strengths include proficiency in HTML, CSS, JavaScript, React JS along with a keen eye for design and user experience._
-
 ### Interests:
 _Enjoy creating interfaces that prioritize the end-user, focusing on usability and a positive user experience._
 _Participating in developer communities, attending conferences, and staying connected with the broader tech community._
