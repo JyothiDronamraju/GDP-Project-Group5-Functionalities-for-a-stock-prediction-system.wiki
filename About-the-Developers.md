@@ -20,8 +20,8 @@ _Continuous learning and staying updated in computer science and data science._
 
 ### Strengths:
 
-_ Proficient in C#, .NET, and Python._
-_ showcasing adaptability and competence in a diverse set of programming languages._
+_Proficient in C#, .NET, and Python._
+_showcasing adaptability and competence in a diverse set of programming languages._
 
 _Full-Stack Competence: Experienced in end-to-end web development, from front-end technologies like HTML, CSS, and JavaScript to back-end with MySQL and Oracle databases, reflecting a comprehensive skill set in software development._
 
