@@ -12,3 +12,21 @@ _Strong problem-solving and analytical skills._
 _Contributing to open-source data science projects._
 _Research in natural language processing, computer vision._
 _Continuous learning and staying updated in computer science and data science._
+
+
+### GitHub Username: _VarshithaGunnala_
+
+### GitHub Profile: _https://github.com/Varshitha-11_
+
+### Strengths:
+
+_ Proficient in C#, .NET, and Python._
+_ showcasing adaptability and competence in a diverse set of programming languages._
+
+_Full-Stack Competence: Experienced in end-to-end web development, from front-end technologies like HTML, CSS, and JavaScript to back-end with MySQL and Oracle databases, reflecting a comprehensive skill set in software development._
+
+### Interests:
+
+_Innovative Problem Solving: Enthusiastic about finding innovative solutions to real-world problems through software development, with a particular focus on creative and efficient problem-solving._
+
+_User-Centric Development: Interested in creating user-friendly interfaces and enhancing the overall user experience, indicating a passion for developing applications that prioritize usability and design._
