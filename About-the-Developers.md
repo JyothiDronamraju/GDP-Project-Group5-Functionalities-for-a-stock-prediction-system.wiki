@@ -36,7 +36,7 @@ _User-Centric Development: Interested in creating user-friendly interfaces and e
 ### GitHub Profile: _https://github.com/kelifakc16_
 
 ### Strengths:
-_ As a front-end developer, my strengths include proficiency in HTML, CSS, JavaScript, React JS along with a keen eye for design and user experience._
+_As a front-end developer, my strengths include proficiency in HTML, CSS, JavaScript, React JS along with a keen eye for design and user experience._
 
 ### Interests:
 _Enjoy creating interfaces that prioritize the end-user, focusing on usability and a positive user experience._
