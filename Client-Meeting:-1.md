@@ -1,11 +1,10 @@
-# Meeting Attendance
+# Who was present
 
 - Naga Jyothi Dronamraju
 - Vamshi Krishna Yaday Gunnala
 - Varshitha Gunnala
 - Kelifa KC
 - Srinivas Peeka
-- Aarthi Reddy Tumu
 
 # Meeting Agenda
 
