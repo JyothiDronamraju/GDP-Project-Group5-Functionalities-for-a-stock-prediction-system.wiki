@@ -52,4 +52,18 @@ _Full-Stack Competence: Experienced in end-to-end web development, from front-en
 ### Interests:
 _User-Centric Development: Interested in creating user-friendly interfaces and enhancing the overall user experience, indicating a passion for developing applications that prioritize usability and design._
 
+### GitHub Username: srinivas3p
+
+### GitHub Profile: [_https://github.com/VamshiKrishna8888_](https://github.com/srinivas3p)
+
+### Strengths:
+Proficient in Java, C++, Python, and R.
+Strong skills in PHP, MySQL, HTML, CSS, JavaScript, Django, Angular, and API development.
+Experience in Artificial Neural Network, Data Processing, and Flask for sentiment analysis.
+Knowledgeable in cloud services, specifically AWS.
+
+### Interests:
+Interested in learning Data Science and Analytics, as well as Artificial Intelligence.
+
+
 
