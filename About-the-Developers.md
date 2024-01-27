@@ -54,7 +54,7 @@ _User-Centric Development: Interested in creating user-friendly interfaces and e
 
 ### GitHub Username: srinivas3p
 
-### GitHub Profile: [_https://github.com/VamshiKrishna8888_](https://github.com/srinivas3p)
+### GitHub Profile: https://github.com/srinivas3p
 
 ### Strengths:
 Proficient in Java, C++, Python, and R.
