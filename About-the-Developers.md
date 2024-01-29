@@ -73,9 +73,10 @@ Interested in learning Data Science and Analytics, as well as Artificial Intelli
 
 Proficient in Python, Terraform, Ansible.
 
-### Work Experience:
+### Interests
 
-Worked as a Cloud Infra Developer. Had the responsibility in provisioning and maintaining the infrastructure in AWS. Remediated the infra and OS related vulnerabilities. Maintained state of the infrastructure using Terraform.
+Interested in Working as a Cloud Infra Developer and to have the responsibility in provisioning and maintaining the infrastructure in AWS. With this, I am interested in Remediating the infra and OS related vulnerabilities and also to Maintain state of the infrastructure using Terraform.
+Interested in building solution in a efficient manner to lessen the regular day to day tasks.
 
 ### Strengths:
 
