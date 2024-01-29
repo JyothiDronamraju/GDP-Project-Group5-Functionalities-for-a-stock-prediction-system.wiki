@@ -65,5 +65,18 @@ Knowledgeable in cloud services, specifically AWS.
 ### Interests:
 Interested in learning Data Science and Analytics, as well as Artificial Intelligence.
 
+### GitHub Username: aarthinwmsu
 
+### GitHub Profile: https://github.com/aarthinwmsu
 
+### Strengths:
+
+Proficient in Python, Terraform, Ansible.
+
+### Work Experience:
+
+Worked as a Cloud Infra Developer. Had the responsibility in provisioning and maintaining the infrastructure in AWS. Remediated the infra and OS related vulnerabilities. Maintained state of the infrastructure using Terraform.
+
+### Strengths:
+
+I believe I possess the necessary skills and strengths for this role. In particular, I have excellent organizational skills and am motivated to complete tasks, even in dynamic and rapidly changing environments. My ability to make informed decisions, coupled with my ability to manage competing demands and tight timelines enable me to maximize efficiency and effectiveness in this role.
