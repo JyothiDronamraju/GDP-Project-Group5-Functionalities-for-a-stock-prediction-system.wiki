@@ -4,7 +4,7 @@ Welcome to the GDP-Project-Group5-Functionalities-for-a-stock-prediction-system 
 
 _Welcome to the wiki page for the *Functionalities-for-a-stock-prediction-system* project! This project aims to develop a comprehensive Stock Prediction System that incorporates various functionalities to assist users in making informed investment decisions in the stock market._
 
-### Project  Overview
+## Project  Overview
 
 _The Stock Prediction System will leverage machine learning algorithms, financial data analysis, and predictive modeling techniques to forecast future stock prices and trends. It will provide users with tools for portfolio management, risk assessment, and decision-making support._
 
@@ -33,3 +33,31 @@ _The Stock Prediction System will leverage machine learning algorithms, financia
 
 8. *Continuous Monitoring and Updates:*
    Establish a mechanism for continuous monitoring of the stock market and update the system accordingly. Adapt the prediction models and algorithms to changing market conditions, ensuring that the system remains relevant and effective over time.
+
+## Wiki Navigation
+
+### Developers
+_Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/About-the-Developers](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/About-the-Developers)
+_Description: Meet the talented developers and contributors who are actively involved in building and shaping the Stock Prediction System. Learn about their backgrounds, skills, and contributions to the project._
+
+### Client Meeting 1
+_Link: [[https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Client-Meeting:-1](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Client-Meeting:-1)]_
+_Description: This page provides a summary and insights from the first client meeting, including client requirements, expectations, and feedback._
+
+### Problem Statement (Draft 1)
+_Link: [[https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Problem-Statement(Draft-1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Problem-Statement(Draft-1))]_
+_Description: Explore the initial draft of the problem statement for the project, outlining the challenges, objectives, and scope of the Stock Prediction System._
+
+### Project Charter
+_Link: [[https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Project-Charter:-Stock-Prediction-System](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Project-Charter:-Stock-Prediction-System)]_
+_Description: Review the project charter, which defines the project's purpose, objectives, stakeholders, deliverables, and constraints, serving as a foundation for project planning and execution._
+
+
+
+
+
+
+
+
+
+
