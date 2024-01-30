@@ -10,7 +10,7 @@ _The Stock Prediction System will leverage machine learning algorithms, financia
 
 # Project Goals
 
-1. *User-Friendly Interface:*
+**1. *User-Friendly Interface:***
    _Develop a user-friendly interface for seamless access and interaction with the Stock Prediction System. Prioritize an intuitive design to enhance user experience._
 
 2. *Data Integration:*
