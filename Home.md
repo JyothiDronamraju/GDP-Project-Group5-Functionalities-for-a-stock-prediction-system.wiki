@@ -56,6 +56,15 @@ _Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-f
 
 _Description: Review the project charter, which defines the project's purpose, objectives, stakeholders, deliverables, and constraints, serving as a foundation for project planning and execution._
 
+###Get Involved
+
+We welcome contributions from developers, data scientists, and finance enthusiasts who are passionate about building innovative solutions for the stock market. Whether you're interested in coding, data analysis, UI/UX design, or project management, there's a place for you in our project community.
+
+Feel free to explore the wiki pages, join discussions on our communication channels, and contribute to the project's development. Together, we can create a powerful Stock Prediction System that empowers users to make informed investment decisions.
+
+Thank you for your interest in the "Functionalities-for-a-stock-prediction-system" project!
+
+This home page provides an overview of the project, its goals, and navigation links to various wiki pages containing detailed information about the project's development and contribution guidelines.
 
 
 
