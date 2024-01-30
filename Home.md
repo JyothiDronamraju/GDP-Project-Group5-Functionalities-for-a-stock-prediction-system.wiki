@@ -37,7 +37,7 @@ _The Stock Prediction System will leverage machine learning algorithms, financia
 ## Wiki Navigation
 
 ### Developers
-Link: https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/About-the-Developers(https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/About-the-Developers)
+Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/About-the-Developers](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/About-the-Developers)
 
 _Description: Meet the talented developers and contributors who are actively involved in building and shaping the Stock Prediction System. Learn about their backgrounds, skills, and contributions to the project._
 
