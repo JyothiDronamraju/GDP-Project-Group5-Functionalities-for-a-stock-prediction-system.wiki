@@ -2,11 +2,11 @@ Welcome to the GDP-Project-Group5-Functionalities-for-a-stock-prediction-system 
 
 # Functionalities for a Stock Prediction System
 
-Welcome to the wiki page for the *Functionalities-for-a-stock-prediction-system* project! This project aims to develop a comprehensive Stock Prediction System that incorporates various functionalities to assist users in making informed investment decisions in the stock market.
+_Welcome to the wiki page for the *Functionalities-for-a-stock-prediction-system* project! This project aims to develop a comprehensive Stock Prediction System that incorporates various functionalities to assist users in making informed investment decisions in the stock market._
 
 ### Project  Overview
 
-The Stock Prediction System will leverage machine learning algorithms, financial data analysis, and predictive modeling techniques to forecast future stock prices and trends. It will provide users with tools for portfolio management, risk assessment, and decision-making support.
+_The Stock Prediction System will leverage machine learning algorithms, financial data analysis, and predictive modeling techniques to forecast future stock prices and trends. It will provide users with tools for portfolio management, risk assessment, and decision-making support._
 
 # Project Goals
 
@@ -19,7 +19,7 @@ The Stock Prediction System will leverage machine learning algorithms, financial
 3. *Prediction Algorithms:*
    Implement advanced prediction algorithms capable of accurately forecasting stock prices and trends. Employ machine learning or statistical models to enhance the precision of predictions.
 
-4.*Portfolio Management Tools:*
+4. *Portfolio Management Tools:*
    Provide robust tools for effective portfolio management, allowing users to track and analyze their investment portfolios. Include features for diversification, asset allocation, and performance evaluation.
 
 5. *Risk Assessment:*
