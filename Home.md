@@ -11,28 +11,28 @@ _The Stock Prediction System will leverage machine learning algorithms, financia
 # Project Goals
 
 1. *User-Friendly Interface:*
-   Develop a user-friendly interface for seamless access and interaction with the Stock Prediction System. Prioritize an intuitive design to enhance user experience.
+   _Develop a user-friendly interface for seamless access and interaction with the Stock Prediction System. Prioritize an intuitive design to enhance user experience._
 
 2. *Data Integration:*
-   Integrate the system with reliable financial data sources to gather both historical and real-time stock market data. Ensure the accuracy and timeliness of the data to support informed decision-making.
+   _Integrate the system with reliable financial data sources to gather both historical and real-time stock market data. Ensure the accuracy and timeliness of the data to support informed decision-making._
 
 3. *Prediction Algorithms:*
-   Implement advanced prediction algorithms capable of accurately forecasting stock prices and trends. Employ machine learning or statistical models to enhance the precision of predictions.
+   _Implement advanced prediction algorithms capable of accurately forecasting stock prices and trends. Employ machine learning or statistical models to enhance the precision of predictions._
 
 4. *Portfolio Management Tools:*
-   Provide robust tools for effective portfolio management, allowing users to track and analyze their investment portfolios. Include features for diversification, asset allocation, and performance evaluation.
+   _Provide robust tools for effective portfolio management, allowing users to track and analyze their investment portfolios. Include features for diversification, asset allocation, and performance evaluation._
 
 5. *Risk Assessment:*
-   Incorporate tools for risk assessment to help users gauge and manage their exposure to market fluctuations. Utilize risk metrics and scenarios to assist in making well-informed investment decisions.
+   _Incorporate tools for risk assessment to help users gauge and manage their exposure to market fluctuations. Utilize risk metrics and scenarios to assist in making well-informed investment decisions._
 
 6. *Optimization Features:*
-   Implement optimization tools to assist users in optimizing their investment portfolios. Consider factors such as risk tolerance, return objectives, and market conditions to help users make strategic investment choices.
+   _Implement optimization tools to assist users in optimizing their investment portfolios. Consider factors such as risk tolerance, return objectives, and market conditions to help users make strategic investment choices._
 
 7. *Regulatory Compliance:*
-   Ensure strict compliance with financial regulations and ethical considerations. Design the system to adhere to industry standards and legal requirements to promote trust and transparency among users.
+   _Ensure strict compliance with financial regulations and ethical considerations. Design the system to adhere to industry standards and legal requirements to promote trust and transparency among users._
 
 8. *Continuous Monitoring and Updates:*
-   Establish a mechanism for continuous monitoring of the stock market and update the system accordingly. Adapt the prediction models and algorithms to changing market conditions, ensuring that the system remains relevant and effective over time.
+   _Establish a mechanism for continuous monitoring of the stock market and update the system accordingly. Adapt the prediction models and algorithms to changing market conditions, ensuring that the system remains relevant and effective over time._
 
 ## Wiki Navigation
 
