@@ -1,4 +1,4 @@
-Welcome to the GDP-Project-Group5-Functionalities-for-a-stock-prediction-system wiki!
+_**Welcome to the GDP-Project-Group5-Functionalities-for-a-stock-prediction-system wiki!**_
 
 # Functionalities for a Stock Prediction System
 
