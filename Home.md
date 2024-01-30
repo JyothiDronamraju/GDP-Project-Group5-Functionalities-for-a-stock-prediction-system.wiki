@@ -19,7 +19,7 @@ The Stock Prediction System will leverage machine learning algorithms, financial
 3. *Prediction Algorithms:*
    Implement advanced prediction algorithms capable of accurately forecasting stock prices and trends. Employ machine learning or statistical models to enhance the precision of predictions.
 
-**Portfolio Management Tools:**
+4.**Portfolio Management Tools:**
    Provide robust tools for effective portfolio management, allowing users to track and analyze their investment portfolios. Include features for diversification, asset allocation, and performance evaluation.
 
 5. **Risk Assessment:**
