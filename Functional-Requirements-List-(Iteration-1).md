@@ -52,3 +52,17 @@ _7.2. The system SHALL evaluate the model against historical data to gauge effec
 _8.1. The system SHALL develop an interface for users to input parameters, visualize predictions, and analyze results._
 
 _8.2. The system SHALL include visualizations of historical and predicted stock prices._
+
+
+**_Alerts and Notifications:_**
+
+_9.1. The system SHOULD implement alerts for users based on significant changes in stock prices or model predictions._
+
+_9.2. The system MAY provide notifications for potential investment opportunities or risks._
+
+**_Portfolio Optimization:_**
+
+_10.1. The system SHOULD develop tools for optimizing investment portfolios based on predicted stock prices and risk tolerance._
+
+_10.2. The system MAY incorporate constraints and preferences in the optimization process._
+
