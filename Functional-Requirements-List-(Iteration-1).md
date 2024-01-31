@@ -25,3 +25,18 @@ _4.1. The system SHALL choose and implement machine learning algorithms (e.g., l
 
 _4.2. The system SHALL optimize algorithms based on performance metrics._
 
+
+**_Training and Testing:_**
+
+
+_5.1. The system SHALL divide historical data into training and testing sets._
+
+_5.2. The system SHALL establish a schedule for retraining the model to adapt to changing market conditions._
+
+
+**_Prediction Generation:_**
+
+_6.1. The system SHALL use the trained model to make stock price predictions based on historical and current data._
+
+_6.2. The system SHALL provide confidence levels or probability distributions for predictions_
+
