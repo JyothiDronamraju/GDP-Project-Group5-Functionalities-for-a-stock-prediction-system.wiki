@@ -14,11 +14,14 @@ _2.2. The system SHALL normalize and scale the data for consistency and comparab
 
 _3.1. The system SHALL implement algorithms to create new features such as moving averages, relative strength indicators, or technical indicators._
 
+
 _3.2. The system SHALL transform data to capture relevant patterns and trends._
+
 
 **_Algorithm Selection:_**
 
 _4.1. The system SHALL choose and implement machine learning algorithms (e.g., linear regression, decision trees, random forests, neural networks)._
+
 
 _4.2. The system SHALL optimize algorithms based on performance metrics._
 
