@@ -40,3 +40,15 @@ _6.1. The system SHALL use the trained model to make stock price predictions bas
 
 _6.2. The system SHALL provide confidence levels or probability distributions for predictions_
 
+
+**_Evaluation Metrics:_**
+
+_7.1. The system SHALL calculate metrics such as MAE, MSE, or accuracy to assess model performance._
+
+_7.2. The system SHALL evaluate the model against historical data to gauge effectiveness._
+
+**_User Interface:_**
+
+_8.1. The system SHALL develop an interface for users to input parameters, visualize predictions, and analyze results._
+
+_8.2. The system SHALL include visualizations of historical and predicted stock prices._
