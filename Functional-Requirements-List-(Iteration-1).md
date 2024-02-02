@@ -79,4 +79,10 @@ _12.1. The system MAY integrate with popular trading platforms for executing tra
 
 _12.2. The system SHOULD ensure compliance with trading regulations and security standards._
 
+_**Risk Management:**_
+
+_13.1. The system SHOULD implement risk management strategies, including stop-loss orders and position sizing._
+
+_13.2. The system MAY calculate and display risk metrics for investment decisions._
+
 
