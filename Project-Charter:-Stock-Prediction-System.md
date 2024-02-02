@@ -8,7 +8,7 @@ _The stock market is inherently volatile, making it challenging for investors to
 
 ## Required Functionality
 
-_For a detailed rundown of the required functionality, please refer to our [Functional Requirements Document]([https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-1)))._
+_For a detailed rundown of the required functionality, please refer to our [Functional Requirements Document] [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-1))_
 
 ## Link to Project Charter
 
