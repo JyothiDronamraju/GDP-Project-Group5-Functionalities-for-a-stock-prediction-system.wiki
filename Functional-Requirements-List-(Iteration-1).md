@@ -66,3 +66,9 @@ _10.1. The system SHOULD develop tools for optimizing investment portfolios base
 
 _10.2. The system MAY incorporate constraints and preferences in the optimization process._
 
+_**Interpretability:**_
+
+_11.1. The system SHOULD provide explanations for model predictions to enhance user understanding._
+
+_11.2. The system MAY include visualizations of feature importance and contribution to predictions._
+
