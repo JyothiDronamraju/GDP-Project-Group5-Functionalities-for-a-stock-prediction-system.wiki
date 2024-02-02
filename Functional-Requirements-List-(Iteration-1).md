@@ -72,3 +72,11 @@ _11.1. The system SHOULD provide explanations for model predictions to enhance u
 
 _11.2. The system MAY include visualizations of feature importance and contribution to predictions._
 
+
+_**Integration with Trading Platforms:**_
+
+_12.1. The system MAY integrate with popular trading platforms for executing trades based on predictions._
+
+_12.2. The system SHOULD ensure compliance with trading regulations and security standards._
+
+
