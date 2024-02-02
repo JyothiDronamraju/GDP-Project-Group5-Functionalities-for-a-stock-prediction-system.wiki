@@ -2,6 +2,8 @@
 
 ### GitHub Profile: _https://github.com/JyothiDronamraju_
 
+### Project Details: _https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system_
+
 ### Strengths:
 _Proficient in Python, Java._
 _Experienced in data preprocessing, analysis, visualization, and machine learning._
@@ -17,6 +19,8 @@ _Continuous learning and staying updated in computer science and data science._
 ### GitHub Username: _VarshithaGunnala_
 
 ### GitHub Profile: _https://github.com/Varshitha-11_
+
+### Project Details: _https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system_
 
 ### Strengths:
 
@@ -35,6 +39,8 @@ _User-Centric Development: Interested in creating user-friendly interfaces and e
 
 ### GitHub Profile: _https://github.com/kelifakc16_
 
+### Project Details: _https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system_
+
 ### Strengths:
 _As a front-end developer, my strengths include proficiency in HTML, CSS, JavaScript, React JS along with a keen eye for design and user experience._
 ### Interests:
@@ -44,6 +50,8 @@ _Participating in developer communities, attending conferences, and staying conn
 ### GitHub Username: _Vamshi Krishna Gunnala_
 
 ### GitHub Profile: _https://github.com/VamshiKrishna8888_
+
+### Project Details: _https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system_
 
 ### Strengths:
 _Proficient in Java._
@@ -55,6 +63,8 @@ _User-Centric Development: Interested in creating user-friendly interfaces and e
 ### GitHub Username: srinivas3p
 
 ### GitHub Profile: https://github.com/srinivas3p
+
+### Project Details: _https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system_
 
 ### Strengths:
 Proficient in Java, C++, Python, and R.
@@ -68,6 +78,8 @@ Interested in learning Data Science and Analytics, as well as Artificial Intelli
 ### GitHub Username: aarthinwmsu
 
 ### GitHub Profile: https://github.com/aarthinwmsu
+
+### Project Details: _https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system_
 
 ### Strengths:
 
