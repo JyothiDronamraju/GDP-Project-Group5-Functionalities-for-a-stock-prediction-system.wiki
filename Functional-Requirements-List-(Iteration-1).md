@@ -85,4 +85,11 @@ _13.1. The system SHOULD implement risk management strategies, including stop-lo
 
 _13.2. The system MAY calculate and display risk metrics for investment decisions._
 
+_**Simulation Environment:**_
+
+_14.1. The system MAY develop a simulated environment for testing strategies without real financial risk._
+
+_14.2. The system MAY simulate the impact of transaction costs and slippage._
+
+
 
