@@ -1,4 +1,4 @@
-# Summary
+##  Summary
 
 _This project aims to develop a stock prediction system to assist investors in making informed decisions. By leveraging machine learning techniques and historical stock data, the system will provide accurate predictions, enabling users to optimize their investment strategies._
 
@@ -10,6 +10,6 @@ _The stock market is inherently volatile, making it challenging for investors to
 
 _For a detailed rundown of the required functionality, please refer to our [Functional Requirements Document](link-to-functional-requirements)._
 
-# Link to Project Charter
+## Link to Project Charter
 
 [Project Charter](link-to-project-charter)
