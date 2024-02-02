@@ -1,7 +1,7 @@
 # Who was present
 
 - Naga Jyothi Dronamraju
-- Vamshi Krishna Yaday Gunnala
+- Vamshi Krishna Yadav Gunnala
 - Varshitha Gunnala
 - Kelifa KC
 - Srinivas Peeka
@@ -26,3 +26,5 @@
 ### Machine Learning Technology Suggestions:
    - Explore and suggest machine learning technologies for project implementation
    - Discuss potential benefits and applications
+
+### Next team meeting: 02/07/2024
