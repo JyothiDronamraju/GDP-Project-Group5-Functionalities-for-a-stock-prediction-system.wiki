@@ -1,6 +1,6 @@
-_**Welcome to the GDP-Project-Group5-Functionalities-for-a-stock-prediction-system wiki!**_
+# _**Welcome to the GDP-Project-Group5-Functionalities-for-a-stock-prediction-system wiki!**_
 
-# Functionalities for a Stock Prediction System
+## Functionalities for a Stock Prediction System
 
 _Welcome to the wiki page for the *Functionalities-for-a-stock-prediction-system* project! This project aims to develop a comprehensive Stock Prediction System that incorporates various functionalities to assist users in making informed investment decisions in the stock market._
 
@@ -8,7 +8,7 @@ _Welcome to the wiki page for the *Functionalities-for-a-stock-prediction-system
 
 _The Stock Prediction System will leverage machine learning algorithms, financial data analysis, and predictive modeling techniques to forecast future stock prices and trends. It will provide users with tools for portfolio management, risk assessment, and decision-making support._
 
-# Project Goals
+## Project Goals
 
 **1. *User-Friendly Interface:***
    _Develop a user-friendly interface for seamless access and interaction with the Stock Prediction System. Prioritize an intuitive design to enhance user experience._
