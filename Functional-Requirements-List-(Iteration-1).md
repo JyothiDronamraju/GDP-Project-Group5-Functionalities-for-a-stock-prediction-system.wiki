@@ -91,5 +91,14 @@ _14.1. The system MAY develop a simulated environment for testing strategies wit
 
 _14.2. The system MAY simulate the impact of transaction costs and slippage._
 
+_**Market Sentiment Analysis:**_
+
+_15.1. The system SHOULD integrate sentiment analysis tools to gauge market sentiment from news articles, social media, or other sources._
+
+_15.2. The system MAY incorporate sentiment data into predictive models._
+
+
+
+
 
 
