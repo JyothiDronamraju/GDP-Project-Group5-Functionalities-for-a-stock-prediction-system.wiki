@@ -86,3 +86,23 @@ _14.2. The framework MAY mimic the affect of exchange costs and slippage._
 _15.1. The framework Ought to coordinated opinion examination tools to gage showcase opinion from news articles, social media, or other sources._
 
 _15.2. The framework MAY join estimation information into prescient models._
+
+**Demonstrate Explainability:**
+
+_16.1. The framework Ought to execute strategies to form demonstrate choices more interpretable._
+
+_16.2. The framework MAY visualize the decision-making handle of the model._
+
+**Persistent Monitoring:**
+
+_17.1. The framework Ought to set up nonstop observing of show performance._
+
+_17.2. The framework MAY occasionally approve against out-of-sample data._
+
+**Compliance and Moral Considerations:**
+
+_18.1. The framework Should guarantee compliance with monetary controls and moral considerations._
+
+_18.2. The framework Ought to communicate show confinements and dangers straightforwardly to users._
+
+
