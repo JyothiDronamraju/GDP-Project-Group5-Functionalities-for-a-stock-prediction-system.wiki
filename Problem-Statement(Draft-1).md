@@ -17,10 +17,6 @@ _Another critical inadequacy pertains to the overreliance on traditional predict
 
 _The process of fine-tuning machine learning algorithms and optimizing hyperparameters is pivotal for enhancing the predictive performance of the system. However, the current approach may lack systematic methodologies for parameter tuning, resulting in suboptimal model configurations. Inefficient parameter settings compromise the predictive accuracy and generalization capability of the models, necessitating a more rigorous and automated approach to hyperparameter optimization._
 
-* **Continuous Performance Monitoring:**
-
-_Continuous performance monitoring is indispensable for assessing the effectiveness and reliability of the stock prediction system over time. However, the existing system may lack robust mechanisms for real-time monitoring of model performance and anomaly detection. Without continuous evaluation, identifying and rectifying issues such as model degradation, data drift, or concept drift becomes challenging, significantly impacting the quality of predictions._
-
 * **Risk Management Strategies:**
 
 _Effective risk management is paramount in mitigating potential losses and safeguarding capital in the volatile stock market environment using stop loss and risk reward strategies. Yet, the current system may lack comprehensive risk management strategies tailored to the specific needs and risk tolerance of investors. Incorporating advanced risk assessment techniques, such as Value at Risk (VaR) analysis, scenario modeling, and stress testing, can furnish investors with better insights into potential downside risks and aid in formulating proactive risk mitigation strategies._
