@@ -3,11 +3,11 @@ _The prevailing approach to stock prediction employed by our client is riddled w
 
 * **Deficiency in Accuracy:**
 
-_The principal flaw in the current stock prediction system lies in its inherent lack of accuracy. Despite the utilization of diverse analytical techniques and machine algorithms, the predictions often diverge substantially from actual market fluctuations. The intricate nature of stock prices, dependent on multifarious parameters and evading predictable patterns, exacerbates this challenge. Furthermore, the selection of suitable machine learning algorithms remains a conundrum, exacerbating the issue. This inaccuracy undermines the reliability of the predictions, potentially steering investment decisions awry._
+_The principal flaw in the current stock prediction system lies in its inherent lack of accuracy. Despite the utilization of diverse analytical techniques and machine algorithms, the predictions often diverge substantially from actual market fluctuations. The intricate nature of stock prices, dependent on multifarious parameters and evading predictable patterns, exacerbates this challenge. Furthermore, the selection of suitable machine learning algorithms remains an issue. This inaccuracy undermines the reliability of the predictions, potentially steering investment decisions awry._
 
 * **Insufficient Data Utilization:**
 
-_The system grapples with limitations concerning the scope and quality of data harnessed for prediction purposes. Historical stock data, financial reports, and market trends are frequently underanalyzed or underutilized, yielding incomplete insights into stock behavior. The unavailability of comprehensive data impedes effective model construction, resulting in predictive models that fail to encapsulate the nuanced dynamics of the market, thereby diminishing their predictive efficacy._
+_The system grapples with limitations concerning the scope and quality of data harnessed for prediction purposes. Historical stock data, financial reports, and market trends are frequently under analyzed , yielding incomplete insights into stock behavior. The unavailability of comprehensive data impedes effective model construction, resulting in predictive models that fail to encapsulate the rapid dynamics of the market, thereby diminishing their predictive efficacy._
 
 * **Overreliance on Traditional Models:**
 
@@ -23,5 +23,5 @@ _Continuous performance monitoring is indispensable for assessing the effectiven
 
 * **Risk Management Strategies:**
 
-_Effective risk management is paramount in mitigating potential losses and safeguarding capital in the volatile stock market environment. Yet, the current system may lack comprehensive risk management strategies tailored to the specific needs and risk tolerance of investors. Incorporating advanced risk assessment techniques, such as Value at Risk (VaR) analysis, scenario modeling, and stress testing, can furnish investors with better insights into potential downside risks and aid in formulating proactive risk mitigation strategies._
+_Effective risk management is paramount in mitigating potential losses and safeguarding capital in the volatile stock market environment using stop loss and risk reward strategies. Yet, the current system may lack comprehensive risk management strategies tailored to the specific needs and risk tolerance of investors. Incorporating advanced risk assessment techniques, such as Value at Risk (VaR) analysis, scenario modeling, and stress testing, can furnish investors with better insights into potential downside risks and aid in formulating proactive risk mitigation strategies._
 
