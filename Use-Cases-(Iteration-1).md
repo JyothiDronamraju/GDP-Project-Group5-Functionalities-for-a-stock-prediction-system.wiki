@@ -95,5 +95,4 @@ Goal: As a user, I want to access real-time data for a specific stock, so I can 
 ![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20Access%20Real-time%20Stock%20Data.jpeg)
 
 
-These are the initial use cases for the stock prediction system. Each use case outlines a specific goal a user might have and the interactions required with the system to achieve that goal. These use cases will serve as the foundation for further development and refinement of the system.
 
