@@ -64,3 +64,19 @@ _Goal: As a user, I want to compare the historical performance of multiple stock
 
 ![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20compare%20Multiple%20Stocks.jpeg)
 
+
+### Use Case 5: Analyze Market Trends
+
+_Goal: As a user, I want to analyze overall market trends, so I can adjust my investment strategy accordingly._
+
+**Interactions:**
+
+* User selects the option to analyze market trends.
+* System retrieves relevant market data from various sources.
+* System presents the analyzed market trends to the user.
+* System processes the data to identify trends such as bullish or bearish patterns.
+
+
+**Use Case Diagram:**
+
+![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20Analyze%20Market%20Trends.jpeg)
