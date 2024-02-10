@@ -80,20 +80,3 @@ _Goal: As a user, I want to analyze overall market trends, so I can adjust my in
 **Use Case Diagram:**
 
 ![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20Analyze%20Market%20Trends.jpeg)
-
-### Use Case 6: Access Real-time Stock Data
-
-Goal: As a user, I want to access real-time data for a specific stock, so I can make immediate decisions based on the current market conditions.
-
-**Interactions:**
-
-* User inputs the stock symbol or name of the company.
-* System retrieves real-time stock price data for the specified stock.
-* System presents the real-time stock data to the user.
-**Use Case Diagram:**
-
-![](![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20Access%20Real-time%20Stock%20Data.jpeg))
-
-
-These are the initial use cases for the stock prediction system. Each use case outlines a specific goal a user might have and the interactions required with the system to achieve that goal. These use cases will serve as the foundation for further development and refinement of the system.
-
