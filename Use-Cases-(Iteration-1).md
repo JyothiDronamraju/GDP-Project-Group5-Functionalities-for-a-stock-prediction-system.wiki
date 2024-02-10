@@ -30,3 +30,21 @@ _Goal: As a user, I want to view historical prices of a specific stock, so I can
 
 
 ![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20View%20Historical%20Stock%20.jpeg)
+
+
+### Use Case 3: Set Notification for Price Threshold
+
+_Goal: As a user, I want to set up notifications for a specific stock when it reaches a certain price threshold, so I can take timely actions._
+
+**Interactions:**
+
+* User inputs the stock symbol or name of the company.
+* User specifies the desired price threshold (e.g., upper or lower limit).
+* System monitors the stock price in real-time.
+* When the stock price reaches the specified threshold, system sends a notification to the user.
+
+
+**Use Case Diagram:**
+
+![SetNotificationToPriceThreshhold](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20Set%20Notification.jpeg)
+
