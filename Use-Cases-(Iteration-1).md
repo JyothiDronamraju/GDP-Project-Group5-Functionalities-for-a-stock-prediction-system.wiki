@@ -14,7 +14,6 @@ _Goal: As a user, I want to obtain a prediction for the price of a specific stoc
 ![https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20get%20stock%20prediction.jpeg](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20get%20stock%20prediction.jpeg)
 
 
-
 ### Use Case 2: View Historical Stock Prices
 
 _Goal: As a user, I want to view historical prices of a specific stock, so I can analyze its past performance._
@@ -47,4 +46,21 @@ _Goal: As a user, I want to set up notifications for a specific stock when it re
 **Use Case Diagram:**
 
 ![SetNotificationToPriceThreshhold](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20Set%20Notification.jpeg)
+
+
+
+### Use Case 4: Compare Multiple Stocks
+
+_Goal: As a user, I want to compare the historical performance of multiple stocks, so I can make informed decisions about diversifying my investment portfolio._
+
+**Interactions:**
+
+* User inputs the symbols or names of multiple stocks.
+* System retrieves historical stock price data for the specified stocks.
+* System displays the historical prices of the selected stocks for comparison to the user.
+
+
+**Use Case Diagram:**
+
+![](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Use%20case%20to%20compare%20Multiple%20Stocks.jpeg)
 
