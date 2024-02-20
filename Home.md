@@ -56,6 +56,21 @@ _Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-f
 
 _Description: Review the project charter, which defines the project's purpose, objectives, stakeholders, deliverables, and constraints, serving as a foundation for project planning and execution._
 
+### Functional Requirements
+_Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-1))_
+
+_Description: Details the essential functions and actions the Stock Prediction System must perform._
+
+### Non-functional Requirements
+_Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1))_
+
+_Description: Covers quality attributes and operational constraints governing system performance._
+
+### Use Cases
+Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Use-Cases-(Iteration-1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Use-Cases-(Iteration-1))
+
+_Description: Illustrates various user-system interactions and scenarios to achieve specific goals._
+
 ### Get Involved
 
 We welcome contributions from developers, data scientists, and finance enthusiasts who are passionate about building innovative solutions for the stock market. Whether you're interested in coding, data analysis, UI/UX design, or project management, there's a place for you in our project community.
