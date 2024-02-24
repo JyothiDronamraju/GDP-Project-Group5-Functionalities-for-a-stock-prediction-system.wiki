@@ -35,8 +35,6 @@ _4. What criteria should we consider when selecting algorithms for our analysis?
 
 * _We'll be comparing data from different industries such as manufacturing, high tech, and insurance, focusing on various metrics._
 
-* _Database management tools like MySQL and MongoDB could be suitable for our Data Management Plan._
-
 * _We can ensure robust training and testing by implementing cross-validation techniques and using separate datasets for training and testing._
 
 * _Criteria for algorithm selection should include accuracy, scalability, and computational efficiency._
