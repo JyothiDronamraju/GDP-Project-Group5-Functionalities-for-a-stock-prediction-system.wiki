@@ -6,7 +6,7 @@
 * Varshitha Gunnala
 * Vamshi Gunnala
 * Srinivas Peeka
-* Arthi Tumu
+* Aarthi Tumu
 * Kelifa KC 
 
 **Meeting Agenda:**
