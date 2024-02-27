@@ -71,6 +71,16 @@ Link: [https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-fo
 
 _Description: Illustrates various user-system interactions and scenarios to achieve specific goals._
 
+### Data Management Plan
+Link: [Click to view Data Management Plan ](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Data-Management-Plan)
+
+_Description: This document outlines the strategies and protocols for managing data within the Stock Prediction System project, including data acquisition, storage, processing, and security measures._
+
+### Client Meeting 2
+Link: [Click to view Client Meeting 2 details(https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Client-Meeting:-2)]
+
+_Description: This page contains a summary and insights from the second client meeting, including updates on project progress, feedback on implemented features, and any new requirements or adjustments discussed with the client._
+
 ### Get Involved
 
 We welcome contributions from developers, data scientists, and finance enthusiasts who are passionate about building innovative solutions for the stock market. Whether you're interested in coding, data analysis, UI/UX design, or project management, there's a place for you in our project community.
