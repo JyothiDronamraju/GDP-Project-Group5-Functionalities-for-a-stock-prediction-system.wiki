@@ -81,6 +81,11 @@ _Link: [Click to view Client Meeting 2 ](https://github.com/JyothiDronamraju/GDP
 
 _Description: This page contains a summary and insights from the second client meeting, including updates on project progress, feedback on implemented features, and any new requirements or adjustments discussed with the client._
 
+### List of Proposed Prototypes (Iteration 1)
+_Link:[Click to view List of Proposed Prototypes (Iteration 1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/List-of-Proposed-Prototypes)_
+
+_Description: Prototyping is crucial in product development, turning abstract ideas into tangible concepts. Our project incorporates various prototypes: Data Collection, UI Design, Data Preprocessing, Algorithm Implementation, and Training/Testing. Explore further details through the provided links._
+
 ### Get Involved
 
 We welcome contributions from developers, data scientists, and finance enthusiasts who are passionate about building innovative solutions for the stock market. Whether you're interested in coding, data analysis, UI/UX design, or project management, there's a place for you in our project community.
