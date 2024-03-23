@@ -7,3 +7,8 @@ _The system SHALL provide interactive charts and graphs for users to explore his
 ### Customizable Alerts:
 
 _The system SHOULD allow users to customize alert thresholds based on their risk tolerance and investment strategies._
+
+
+### Feedback Mechanism:
+
+_The system MAY incorporate a feedback mechanism for users to provide input on the accuracy of forecasts, which can be used for model refinement._
