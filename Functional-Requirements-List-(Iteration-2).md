@@ -12,3 +12,9 @@ _The system SHOULD allow users to customize alert thresholds based on their risk
 ### Feedback Mechanism:
 
 _The system MAY incorporate a feedback mechanism for users to provide input on the accuracy of forecasts, which can be used for model refinement._
+
+
+### Cross-Platform Compatibility:
+_The system MAY ensure cross-platform compatibility, allowing users to access features seamlessly across various devices and operating systems._
+
+
