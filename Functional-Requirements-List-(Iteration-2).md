@@ -6,7 +6,7 @@ _The system SHALL provide interactive charts and graphs for users to explore his
 
 ### Customizable Alerts:
 
-_The system SHOULD allow users to customize alert thresholds based on their risk tolerance and investment strategies._
+_The system SHOULD allow users to customize alert thresholds based on their risk tolerance and investment strategies._ 
 
 
 ### Feedback Mechanism:
