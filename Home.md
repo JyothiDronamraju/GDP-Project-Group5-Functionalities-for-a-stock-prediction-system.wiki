@@ -86,6 +86,13 @@ _Link:[Click to view List of Proposed Prototypes (Iteration 1)](https://github.c
 
 _Description: Prototyping is crucial in product development, turning abstract ideas into tangible concepts. Our project incorporates various prototypes: Data Collection, UI Design, Data Preprocessing, Algorithm Implementation, and Training/Testing. Explore further details through the provided links._
 
+###Functional Requirements (Iteration 2):
+
+_Link:[Click to view Functional Requirements(Iteration 2)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-2))_
+
+_Description: Outlines additional features requested by the client for the system. These include data visualization for historical stock data and predictions, customizable alerts, a feedback mechanism for forecast accuracy, and cross-platform compatibility._
+
+
 ### Get Involved
 
 We welcome contributions from developers, data scientists, and finance enthusiasts who are passionate about building innovative solutions for the stock market. Whether you're interested in coding, data analysis, UI/UX design, or project management, there's a place for you in our project community.
