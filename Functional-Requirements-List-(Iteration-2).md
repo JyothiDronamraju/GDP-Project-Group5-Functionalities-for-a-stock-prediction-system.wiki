@@ -74,19 +74,20 @@ _12.2. The system MAY periodically validate against out-of-sample data._
 
 ### Data Visualization:
 
-_The system SHALL provide interactive charts and graphs for users to explore historical stock data and model predictions._
+_13.1. The system SHALL provide interactive charts and graphs for users to explore historical stock data and model predictions._
 
 ### Customizable Alerts:
 
-_The system SHOULD allow users to customize alert thresholds based on their risk tolerance and investment strategies._ 
+_14.1. The system SHOULD allow users to customize alert thresholds based on their risk tolerance and investment strategies._ 
 
 
 ### Feedback Mechanism:
 
-_The system MAY incorporate a feedback mechanism for users to provide input on the accuracy of forecasts, which can be used for model refinement._
+_15.1. The system MAY incorporate a feedback mechanism for users to provide input on the accuracy of forecasts, which can be used for model refinement._
 
 
 ### Cross-Platform Compatibility:
-_The system MAY ensure cross-platform compatibility, allowing users to access features seamlessly across various devices and operating systems._
+
+_16.1.The system MAY ensure cross-platform compatibility, allowing users to access features seamlessly across various devices and operating systems._
 
 
