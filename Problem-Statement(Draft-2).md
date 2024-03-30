@@ -23,3 +23,8 @@ _Effective risk management is paramount in mitigating potential losses and safeg
 
 # Problem Statement(Draft 2)
 
+1.**Fragmented Decision Support:**
+
+_The system's decision support capabilities are fragmented, inhibiting users' ability to translate predictions into actionable investment strategies. Although the system generates stock price forecasts based on historical and current data, the absence of integrated decision support features hampers users' capacity to evaluate and act upon the predictions effectively. This fragmentation undermines the system's utility as a comprehensive decision-making tool, detracting from its effectiveness in guiding investment decisions and portfolio management._
+
+
