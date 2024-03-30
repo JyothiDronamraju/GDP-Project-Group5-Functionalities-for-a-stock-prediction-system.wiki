@@ -31,4 +31,8 @@ _The system's decision support capabilities are fragmented, inhibiting users' ab
 
 _The absence of customizable alerts tailored to users' risk tolerance and investment strategies contributes to limited user engagement and proactive decision-making. While the system provides stock price forecasts based on historical and current data, the lack of personalized alerts diminishes users' ability to stay informed about significant changes in stock prices or model predictions. This limitation reduces user satisfaction and inhibits the system's effectiveness in facilitating timely and informed investment decisions._
 
+3.**Inadequate Visualization Capabilities:**
+
+_The stock prediction system's visualization capabilities fall short of providing users with interactive charts and graphs to explore historical stock data and model predictions. Despite the availability of various charting libraries and frameworks, the system fails to leverage these tools to enhance data visualization and user understanding. This inadequacy restricts users' ability to gain insights from visual representations of data trends, undermining the system's usability and decision support functionalities._
+
 
