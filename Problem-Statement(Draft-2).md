@@ -27,4 +27,8 @@ _Effective risk management is paramount in mitigating potential losses and safeg
 
 _The system's decision support capabilities are fragmented, inhibiting users' ability to translate predictions into actionable investment strategies. Although the system generates stock price forecasts based on historical and current data, the absence of integrated decision support features hampers users' capacity to evaluate and act upon the predictions effectively. This fragmentation undermines the system's utility as a comprehensive decision-making tool, detracting from its effectiveness in guiding investment decisions and portfolio management._
 
+2.**Limited User Engagement:**
+
+_The absence of customizable alerts tailored to users' risk tolerance and investment strategies contributes to limited user engagement and proactive decision-making. While the system provides stock price forecasts based on historical and current data, the lack of personalized alerts diminishes users' ability to stay informed about significant changes in stock prices or model predictions. This limitation reduces user satisfaction and inhibits the system's effectiveness in facilitating timely and informed investment decisions._
+
 
