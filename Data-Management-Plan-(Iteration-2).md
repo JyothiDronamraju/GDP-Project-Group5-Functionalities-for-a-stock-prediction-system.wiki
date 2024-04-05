@@ -15,12 +15,6 @@ _Close Price: This is the final price at which a stock trades before the market 
 
 _High Price: This is the highest price at which a stock trades during a given trading day._
 
-Contact:  +1 (660) 276-9408
-
-      Designation: Manager
-
-         Email:   [rashmi.raghavan@walmart.com](mailto:rashmi.raghavan@walmart.com)
-
 _Low Price: This is the lowest price at which a stock trades during a given trading day._
 
 **2. Volume of the company stock:**
