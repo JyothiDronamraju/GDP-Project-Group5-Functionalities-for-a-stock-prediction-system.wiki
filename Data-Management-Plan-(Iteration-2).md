@@ -15,6 +15,12 @@ _Close Price: This is the final price at which a stock trades before the market 
 
 _High Price: This is the highest price at which a stock trades during a given trading day._
 
+Contact:  +1 (660) 276-9408
+
+      Designation: Manager
+
+         Email:   [rashmi.raghavan@walmart.com](mailto:rashmi.raghavan@walmart.com)
+
 _Low Price: This is the lowest price at which a stock trades during a given trading day._
 
 **2. Volume of the company stock:**
@@ -78,3 +84,6 @@ _Implement regular automated backups of the data to a secure location to prevent
 
 _Enforce strong password policies and implement two-factor authentication to ensure that only authorized users can access the data._
 
+**Data Encryption in Transit and at Rest:**
+
+_Encrypt data during transmission over networks and storage on disk to protect it from unauthorized access._
