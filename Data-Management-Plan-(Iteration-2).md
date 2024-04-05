@@ -90,3 +90,13 @@ _Establish a simple data retention policy specifying how long data should be ret
 
 _Set up basic monitoring and alerting systems to notify administrators of any unusual activity or potential security breaches._
 
+**Regular Security Updates:** 
+
+_Ensure that software and systems are regularly updated with the latest security patches to protect against known vulnerabilities._
+
+**Training on Data Security Best Practices:**
+
+_Provide basic training to team members on data security best practices, including password management, phishing awareness, and safe handling of sensitive data._
+
+
+
