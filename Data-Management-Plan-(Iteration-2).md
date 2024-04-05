@@ -86,4 +86,7 @@ _Encrypt data during transmission over networks and storage on disk to protect i
 
 _Establish a simple data retention policy specifying how long data should be retained based on regulatory requirements and business needs._
 
+**Monitoring and Alerts:**
+
+_Set up basic monitoring and alerting systems to notify administrators of any unusual activity or potential security breaches._
 
