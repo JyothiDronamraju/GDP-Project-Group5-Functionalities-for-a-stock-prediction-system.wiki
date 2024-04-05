@@ -90,6 +90,6 @@ _Encrypt data during transmission over networks and storage on disk to protect i
 
 **Data Retention Policy:**
 
-_ Establish a simple data retention policy specifying how long data should be retained based on regulatory requirements and business needs._
+_Establish a simple data retention policy specifying how long data should be retained based on regulatory requirements and business needs._
 
 
