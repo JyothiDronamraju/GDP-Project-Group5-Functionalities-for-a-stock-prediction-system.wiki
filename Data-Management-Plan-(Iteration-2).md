@@ -72,5 +72,5 @@ _Storing the prediction data and model outputs for display in the UI for visuali
 
 **Regular Data Backups:**
 
-_ Implement regular automated backups of the data to a secure location to prevent loss in case of system failures or data corruption._
+_Implement regular automated backups of the data to a secure location to prevent loss in case of system failures or data corruption._
 
