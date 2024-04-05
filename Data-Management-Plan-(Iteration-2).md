@@ -1,4 +1,4 @@
-# Data Management Plan (Iteration 1)
+### Data Management Plan (Iteration 1)
 [Click here to view sample data files](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/tree/main/Data)
 
 ### Summary of Data:
