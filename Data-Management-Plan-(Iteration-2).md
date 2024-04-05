@@ -74,6 +74,7 @@ _Storing the prediction data and model outputs for display in the UI for visuali
 
 _Implement regular automated backups of the data to a secure location to prevent loss in case of system failures or data corruption._
 
+**Access Control and User Authentication:**
 
-_Access Control and User Authentication: Enforce strong password policies and implement two-factor authentication to ensure that only authorized users can access the data._
+_Enforce strong password policies and implement two-factor authentication to ensure that only authorized users can access the data._
 
