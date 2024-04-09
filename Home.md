@@ -126,4 +126,6 @@ _5. **How does the system handle outlier data or unexpected market events that m
 
    _*Answer*: Our system is designed to handle outlier data and unexpected market events by incorporating robust risk assessment mechanisms and adaptive algorithms. It utilizes techniques such as anomaly detection and scenario analysis to identify and mitigate the impact of outliers on predictions. Additionally, our team continuously monitors market conditions and updates the system accordingly to ensure its responsiveness to changing dynamics, thereby enhancing its reliability and effectiveness in providing informed investment insights._
 
+_6. **Is the Stock Prediction System accessible on mobile devices?**_
 
+   _*Answer*: Yes, the Stock Prediction System is designed to be accessible on mobile devices, allowing users to access and utilize its functionalities conveniently from their smartphones or tablets. Whether you're at home, in the office, or on the go, you can stay connected to the stock market and make informed investment decisions anytime, anywhere._
