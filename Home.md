@@ -6,7 +6,7 @@ _Welcome to the wiki page for the *Functionalities-for-a-stock-prediction-system
 
 ## Project  Overview
 
-_The Stock Prediction System will leverage machine learning algorithms, financial data analysis, and predictive modeling techniques to forecast future stock prices and trends. It will provide users with tools for portfolio management, risk assessment, and decision-making support._
+_The Stock Prediction System amalgamates state-of-the-art machine learning algorithms, rigorous financial data analysis, and advanced predictive modeling techniques to deliver accurate forecasts of future stock prices and trends. Beyond predictions, it equips users with a comprehensive suite of tools for portfolio management, enabling them to optimize asset allocation, track performance, and diversify their investments effectively. Additionally, the system offers robust risk assessment features, empowering users to evaluate and mitigate potential market risks, while providing decision-making support through actionable insights derived from comprehensive market analysis._
 
 ## Project Goals
 
