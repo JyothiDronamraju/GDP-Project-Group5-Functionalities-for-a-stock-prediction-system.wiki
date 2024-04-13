@@ -88,7 +88,7 @@ _Description: Prototyping is crucial in product development, turning abstract id
 ### Development
 _Link:[Click to view About Development](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Development)_
 
-###Functional Requirements (Iteration 2):
+### Functional Requirements (Iteration 2):
 
 _Link:[Click to view Functional Requirements(Iteration 2)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Functional-Requirements-List-(Iteration-2))_
 
