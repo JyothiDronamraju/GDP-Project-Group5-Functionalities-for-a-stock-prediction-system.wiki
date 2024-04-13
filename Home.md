@@ -29,10 +29,10 @@ _The Stock Prediction System amalgamates state-of-the-art machine learning algor
    _Implement optimization tools to assist users in optimizing their investment portfolios. Consider factors such as risk tolerance, return objectives, and market conditions to help users make strategic investment choices._
 
 **7. *Regulatory Compliance:***
-   _Ensure strict compliance with financial regulations and ethical considerations. Design the system to adhere to industry standards and legal requirements to promote trust and transparency among users._
+   _Ensure rigorous adherence to financial regulations and ethical issues. Develop the system in accordance with established industry norms and legal obligations to foster confidence and openness among users._
 
 **8. *Continuous Monitoring and Updates:***
-   _Establish a mechanism for continuous monitoring of the stock market and update the system accordingly. Adapt the prediction models and algorithms to changing market conditions, ensuring that the system remains relevant and effective over time._
+   _Implement a system to consistently monitor the stock market and make necessary updates to the system. Modify the prediction models and algorithms to accommodate fluctuations in market conditions, guaranteeing the system's continued relevance and effectiveness as time progresses.._
 
 ## Wiki Navigation
 
