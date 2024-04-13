@@ -85,6 +85,7 @@ _Description: This page contains a summary and insights from the second client m
 _Link:[Click to view List of Proposed Prototypes (Iteration 1)](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/List-of-Proposed-Prototypes)_
 ### Meeting Minutes
 _Link:[Click to view About Meeting Minutes](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Meeting-Minutes)_
+### Development
 _Link:[Click to view About Development](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Development)_
 
 ### Functional Requirements (Iteration 2):
