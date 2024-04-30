@@ -10,9 +10,9 @@ use of evaualtion metrics.
 |--------------------|--------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
 | Srinivas Peeka    | Researching more machine algorithms             | Including machine learning algorithms can greatly enhance the user experience of prediction.                    |
 | Kelifa kc          | Enhancing user interface design                 | Implementing more user interface components to make it more compelling.                                           |
-| Varshit Gunnala   | Training more machine learning models           | Implementing code for additional machine learning models.                                                          |
+| Varshitha Gunnala   | Training more machine learning models           | Implementing code for additional machine learning models.                                                          |
 | Jyothi Dronamraju | Working with Flask backend                      | Getting data from the backend and displaying it.                                                                   |
-| Vamshi Gunnala     | Training and splitting more data                | Feeding more data to the algorithm and deciding percentages for training and testing data.                        |
+| Vamshi Krishna Gunnala     | Training and splitting more data                | Feeding more data to the algorithm and deciding percentages for training and testing data.                        |
 | Arthi Reddy Tumu   | Evaluation metrics                              | Utilizing evaluation metrics to determine accuracy and improve it.                                                 |
 
 
