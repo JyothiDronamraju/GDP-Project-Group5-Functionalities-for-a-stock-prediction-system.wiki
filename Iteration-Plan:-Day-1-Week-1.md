@@ -6,6 +6,8 @@ The research work involves multiple components that require thorough examination
 various components in the user interrface
 use of evaualtion metrics.
 
+**Task Assigned:**
+
 | Name               | Task                                             | Verification                                                                                                      |
 |--------------------|--------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
 | Srinivas Peeka    | Researching more machine algorithms             | Including machine learning algorithms can greatly enhance the user experience of prediction.                    |
