@@ -1,4 +1,4 @@
-****What tasks from the previous iteration plan did not get completed?  ****
+**What tasks from the previous iteration plan did not get completed?**
 
 The below mentioned are the tasks which are not completed from the previous iteration.
 we have completed more data collection preprocessing. The incomplete work from the previous iteration is collecting more different type of datasets from various sources. We need to complete the code implementation of the algorithms seamlessly to have the application work fast .More implementation of machine algorithms and more acheiving more accuracy. desiginng and more appealing User interafec for visualization. enhacing coding part of the flask back end and hyperparameters
