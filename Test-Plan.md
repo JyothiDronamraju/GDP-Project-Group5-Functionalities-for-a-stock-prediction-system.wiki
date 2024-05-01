@@ -68,36 +68,37 @@ The goals of the test plan are to:
 
 ### Web Interface
 
-| Requirement | Test Case Description                            | Test Type       | Person Responsible   | Completed |
-| ----------- | ----------------------------------------------- | ----------------| ---------------------| --------- |
-| FR 1.1      | System authenticates correct credentials      | Unit            | Aarthi Tumu          |           |
-| FR 1.2      | System rejects incorrect credentials          | Unit            | Naga Jyothi Dronamraju |           |
-| FR 2.1      | Missing data handling                          | Unit            | Varshitha Gunnala    |           |
-| FR 4.1      | LSTM model selection                           | Unit            | Vamshi Gunnala       |           |
-| FR 5.1      | Data partitioning into training and testing sets | Unit          | Kelifa KC            |           |
-| FR 6.1      | Stock price forecast generation               | Unit            | Srinivas Peeka       |           |
-| FR 7.1      | Calculation of MSE during training            | Unit            | Aarthi Tumu          |           |
-| FR 8.1      | User input of stock symbols                   | UI (Selenium)   | Naga Jyothi Dronamraju |           |
-| FR 8.2      | Visualization of historical and predicted stock prices | UI (Manual inspection) | Varshitha Gunnala |           |
-| FR 13.1     | Interactive charts and graphs                 | UI (Manual inspection) | Vamshi Gunnala    |           |
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed | How it will be tested | Test Cases | Pass/Fail Criteria |
+|-------------|-----------------------|-----------|---------------------|-----------|-----------------------|------------|--------------------|
+| FR 1.1      | System authenticates correct credentials | Unit | Aarthi Tumu | | Verify that the system successfully authenticates correct credentials. | General case: Provide valid username and password. Error case: Provide invalid password. Edge case: Provide empty username and password fields. | All test cases should pass. |
+| FR 1.2      | System rejects incorrect credentials | Unit | Naga Jyothi Dronamraju | | Verify that the system rejects incorrect credentials. | General case: Provide valid username and incorrect password. Error case: Provide invalid username. Edge case: Provide long string inputs. | All test cases should pass. |
+| FR 2.1      | Missing data handling | Unit | Varshitha Gunnala | | Test the system's ability to handle missing data. | General case: Data with missing values. Error case: Data with incomplete records. Edge case: Data with outliers. | All test cases should pass. |
+| FR 4.1      | LSTM model selection | Unit | Vamshi Gunnala | | Verify the selection of the LSTM model. | General case: Selecting LSTM model. Error case: Selecting incorrect model. Edge case: Providing invalid input. | The selected model should be the LSTM model. |
+| FR 5.1      | Data partitioning into training and testing sets | Unit | Kelifa KC | | Test the partitioning of data into training and testing sets. | General case: Random partitioning of data. Error case: Unequal partitioning of data. Edge case: Partitioning with small dataset. | Training and testing datasets should be partitioned correctly. |
+| FR 6.1      | Stock price forecast generation | Unit | Srinivas Peeka | | Verify the generation of stock price forecasts. | General case: Forecasting future stock prices. Error case: Incorrect forecasting algorithm. Edge case: Forecasting during extreme market conditions. | Forecasted prices should be close to actual prices. |
+| FR 7.1      | Calculation of MSE during training | Unit | Aarthi Tumu | | Test the calculation of Mean Squared Error (MSE) during model training. | General case: Calculation with known inputs and outputs. Error case: Calculation with incorrect formula. Edge case: Calculation with large dataset. | Calculated MSE should match expected values. |
+| FR 8.1      | User input of stock symbols | UI (Selenium) | Naga Jyothi Dronamraju | | Verify the user input functionality for stock symbols. | General case: Entering valid stock symbols. Error case: Entering invalid symbols. Edge case: Entering symbols with special characters. | System should accept valid stock symbols and reject invalid ones. |
+| FR 8.2      | Visualization of historical and predicted stock prices | UI (Manual inspection) | Varshitha Gunnala | | Inspect the accuracy of visualized historical and predicted stock prices. | General case: Visual inspection of trends. Error case: Inaccurate representation of data. Edge case: Visualization during extreme market conditions. | Visualizations should accurately represent historical and predicted stock prices. |
+| FR 13.1     | Interactive charts and graphs | UI (Manual inspection) | Vamshi Gunnala | | Inspect the functionality of interactive charts and graphs. | General case: Interacting with charts to view details. Error case: Non-responsive or incorrect chart behavior. Edge case: Using charts with large datasets. | Interactive charts should respond correctly to user interactions and display accurate information. |
+
 
 
 ### Web Framework Performance on Various Browsers
 
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|-------------|-----------------------|-----------|---------------------|-----------|
-| FR 1.1      | System performance on Google Chrome | Manual | Kelifa KC | |
-| FR 1.2      | System performance on Mozilla Firefox | Manual | Kelifa KC | |
-| FR 12.1     | Continuous monitoring of web framework performance | Manual | Varshitha Gunnala | |
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed | How it will be tested | Test Cases | Pass/Fail Criteria |
+|-------------|-----------------------|-----------|---------------------|-----------|-----------------------|------------|---------------------|
+| FR 1.1      | System performance on Google Chrome | Manual | Kelifa KC | | The system's performance on Google Chrome will be manually assessed by observing its responsiveness and load times under various conditions. | General cases: Normal browsing scenarios | The system should respond within an acceptable time frame without significant delays. |
+| FR 1.2      | System performance on Mozilla Firefox | Manual | Kelifa KC | | The system's performance on Mozilla Firefox will be manually assessed by observing its responsiveness and load times under various conditions. | General cases: Normal browsing scenarios | The system should respond within an acceptable time frame without significant delays. |
+| FR 12.1     | Continuous monitoring of web framework performance | Manual | Varshitha Gunnala | | The web framework's performance will be continuously monitored using performance monitoring tools and logging mechanisms. | Continuous monitoring and logging of response times and resource usage | The system should maintain stable performance over time without significant degradation. |
 
 ### Customizable Alerts
 
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|-------------|-----------------------|-----------|---------------------|-----------|
-| FR 14.1     | Verification of customizable alert thresholds | Manual | Srinivas Peeka | |
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed | How it will be tested | Test Cases | Pass/Fail Criteria |
+|-------------|-----------------------|-----------|---------------------|-----------|-----------------------|------------|---------------------|
+| FR 14.1     | Verification of customizable alert thresholds | Manual | Srinivas Peeka | | The appropriateness of customizable alert thresholds will be verified through manual testing and validation against predefined criteria and user preferences. | General cases: Setting different alert thresholds | The alert thresholds should trigger notifications accurately based on predefined criteria. |
 
 ### Feedback Mechanism
 
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|-------------|-----------------------|-----------|---------------------|-----------|
-| FR 15.1     | Analysis of user feedback for model refinement | Manual | Naga Jyothi Dronamraju | |
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed | How it will be tested | Test Cases | Pass/Fail Criteria |
+|-------------|-----------------------|-----------|---------------------|-----------|-----------------------|------------|---------------------|
+| FR 15.1     | Analysis of user feedback for model refinement | Manual | Naga Jyothi Dronamraju | | User feedback will be collected and analyzed manually to identify patterns, trends, and areas for model refinement. | Analyzing user feedback data and identifying actionable insights | The feedback analysis should provide valuable insights for improving the model's accuracy and performance. |
