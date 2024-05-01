@@ -1,5 +1,3 @@
-# Test Plan
-
 ### Stock Prediction System      
 ### Last updated: 05/01/2024
 
