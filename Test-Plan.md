@@ -48,7 +48,7 @@ The goals of the test plan are to:
 
 | Feature description                           | List of functional requirements | Rationale |
 | ----------------------------------------------| -------------------------------- | --------- |
-| Web framework performance on various browsers | FR 1.1, 1.2, 12.1                 | Performance of the web framework on different browsers may vary, but it's not feasible to write automated tests for this aspect. Performance testing on different browsers would require manual inspection and observation by testers or users. |
+| Web framework performance on various browsers | FR 12.1                 | Performance of the web framework on different browsers may vary, but it's not feasible to write automated tests for this aspect. Performance testing on different browsers would require manual inspection and observation by testers or users. |
 | Customizable alerts                           | FR 14.1                           | While the implementation of customizable alerts may be tested, the appropriateness of alert thresholds for specific users may require manual validation. |
 | Feedback mechanism                            | FR 15.1                           | While the existence and functionality of the feedback mechanism may be tested, the interpretation and utilization of user feedback for model refinement may involve manual analysis. |
 
