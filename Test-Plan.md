@@ -48,7 +48,7 @@ The goals of the test plan are to:
 
 | Feature description                           | List of functional requirements | Rationale |
 | ----------------------------------------------| -------------------------------- | --------- |
-| Web framework performance on various browsers | FR 12.1                 | Performance of the web framework on different browsers may vary, but it's not feasible to write automated tests for this aspect. Performance testing on different browsers would require manual inspection and observation by testers or users. |
+| Web framework performance on various browsers | FR 1.1, 1.2, 12.1                 | Performance of the web framework on different browsers may vary, but it's not feasible to write automated tests for this aspect. Performance testing on different browsers would require manual inspection and observation by testers or users. |
 | Customizable alerts                           | FR 14.1                           | While the implementation of customizable alerts may be tested, the appropriateness of alert thresholds for specific users may require manual validation. |
 | Feedback mechanism                            | FR 15.1                           | While the existence and functionality of the feedback mechanism may be tested, the interpretation and utilization of user feedback for model refinement may involve manual analysis. |
 
@@ -82,3 +82,24 @@ The goals of the test plan are to:
 | FR 8.1      | User input of stock symbols                   | UI (Selenium)   | Naga Jyothi Dronamraju |           |
 | FR 8.2      | Visualization of historical and predicted stock prices | UI (Manual inspection) | Varshitha Gunnala |           |
 | FR 13.1     | Interactive charts and graphs                 | UI (Manual inspection) | Vamshi Gunnala    |           |
+
+
+### Web Framework Performance on Various Browsers
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|-------------|-----------------------|-----------|---------------------|-----------|
+| FR 1.1      | System performance on Google Chrome | Manual | Kelifa KC | |
+| FR 1.2      | System performance on Mozilla Firefox | Manual | Kelifa KC | |
+| FR 12.1     | Continuous monitoring of web framework performance | Manual | Varshitha Gunnala | |
+
+### Customizable Alerts
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|-------------|-----------------------|-----------|---------------------|-----------|
+| FR 14.1     | Verification of customizable alert thresholds | Manual | Srinivas Peeka | |
+
+### Feedback Mechanism
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|-------------|-----------------------|-----------|---------------------|-----------|
+| FR 15.1     | Analysis of user feedback for model refinement | Manual | Naga Jyothi Dronamraju | |
