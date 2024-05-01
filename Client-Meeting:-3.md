@@ -19,7 +19,7 @@
 * _Reviewing Evaluation Strategies for Model Prediction.._
 
 
-### **Specific questions asked (and who asked them):**
+### **Specific questions asked:**
 
 _1. What is MSE & MAE?_
 
@@ -31,7 +31,7 @@ _4. Why the metric changes are done?_
 
 _5. Are calculations of metrics done?_
 
-### **Specific answers given (and who gave them):**
+### **Specific answers given:**
 
 * _Mean Squared Error (MSE) measures the average squared difference between predicted values and actual values, emphasizing larger errors. Mean Absolute Error (MAE) measures the average absolute difference between predicted values and actual values, providing a more intuitive understanding of prediction accuracy.._
 
