@@ -15,7 +15,7 @@
 | Kelifa kc          | Enhancing user interface design                 | Implementing more user interface components to make it more compelling.                                           |
 | Varshitha Gunnala   | Optimization of Model Hyperparameters           | Fine-tune the hyperparameters of machine learning models to improve their performance.                                                          |
 | Jyothi Dronamraju | Working with Flask backend                      | Getting data from the backend and displaying it.                                                                   |
-| Vamshi Krishna Gunnala     | Training and splitting more data                | Feeding more data to the algorithm and deciding percentages for training and testing data.                        |
+| Vamshi Krishna Gunnala     | Training more machine learning models              | Implementing code for additional machine learning models.                        |
 | Aarthi Reddy Tumu   | Evaluation metrics                              | Utilizing evaluation metrics to determine accuracy and improve it.                                                 |
 
 
