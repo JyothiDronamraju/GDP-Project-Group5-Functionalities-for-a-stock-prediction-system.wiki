@@ -71,6 +71,21 @@ _Link: [Click to view Use cases](https://github.com/JyothiDronamraju/GDP-Project
 
 _Description: Illustrates various user-system interactions and scenarios to achieve specific goals._
 
+
+### Iteration Plan: Day 1 Week 1
+
+_Link: [Click to view Iteration Plan](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Iteration-Plan:-Day-1-Week-1)_
+
+_Description: Complete UI design enhancements, implement metric changes for accuracy improvement, integrate with web backend for real-time stock predictions, refine algorithm selection, optimize model hyperparameters, and explore feature engineering._
+
+
+### Iteration Plan: Day 3 Week 1
+
+_Link: [Click to view Iteration Plan](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Iteration-Plan:-Day-3-Week-1)_
+
+_Description: Complete UI design enhancements, implement metric changes for accuracy improvement, integrate with web backend for real-time stock predictions, refine algorithm selection, optimize model hyperparameters, and explore feature engineering._
+
+
 ### Data Management Plan
 _Link: [Click to view Data Management Plan ](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Data-Management-Plan)_
 
