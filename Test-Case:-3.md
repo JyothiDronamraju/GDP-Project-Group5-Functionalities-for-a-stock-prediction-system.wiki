@@ -1,10 +1,11 @@
 | Test Case ID | SPS-03 |
 |--------------|--------|
 | Test Case Description | Missing data handling |
-| Created By | Naga Jyothi Dronamraju |
+| Created By | Varshitha Gunnala |
+| Reviewed By | Naga Jyothi Dronamraju|
 | Version | 1.0 |
 | QA Tester’s Log | Missing data handling by Varshitha |
-| Tester's Name | Varshitha |
+| Tester's Name | Varshitha Gunnala |
 | Date Tested | May 2, 2024 |
 | Test Case (Pass/Fail/Not Executed) | Pass |
 
