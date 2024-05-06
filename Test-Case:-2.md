@@ -2,9 +2,10 @@
 |--------------|--------|
 | Test Case Description | System rejects incorrect credentials |
 | Created By | Naga Jyothi Dronamraju |
+| Reviewed By | Naga Jyothi Dronamraju|
 | Version | 1.0 |
 | QA Tester’s Log | System rejects incorrect credentials by Jyothi |
-| Tester's Name | Jyothi |
+| Tester's Name | Naga Jyothi Dronamraju |
 | Date Tested | May 2, 2024 |
 | Test Case (Pass/Fail/Not Executed) | Pass |
 
