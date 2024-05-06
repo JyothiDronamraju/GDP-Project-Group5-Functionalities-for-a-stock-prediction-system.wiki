@@ -1,11 +1,11 @@
 | Test Case ID | SPS-01 |
 |--------------|--------|
 | Test Case Description | System authenticates correct credentials |
-| Created By | Aarthi |
-| Reviewed By | Jyothi |
+| Created By | Aarthi Tumu |
+| Reviewed By | Naga Jyothi Dronamraju|
 | Version | 1.0 |
 | QA Tester’s Log | System authenticates correct credentials by Aarthi |
-| Tester's Name | Aarthi |
+| Tester's Name | Aarthi Tumu |
 | Date Tested | May 1, 2024 |
 | Test Case (Pass/Fail/Not Executed) | Pass |
 
