@@ -4,8 +4,8 @@
 | Created By | Aarthi Tumu |
 | Reviewed By | Naga Jyothi Dronamraju |
 | Version | 1.0 |
-| QA Tester’s Log | Calculation of MSE during training by (To be filled) |
-| Tester's Name | (To be filled) |
+| QA Tester’s Log | Calculation of MSE during training by Aarthi |
+| Tester's Name | Aarthi |
 | Date Tested | May 3, 2024 |
 | Test Case (Pass/Fail/Not Executed) | Pass |
 
