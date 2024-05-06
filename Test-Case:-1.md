@@ -1,18 +1,18 @@
 | Test Case ID | SPS-01 |
 |--------------|--------|
 | Test Case Description | System authenticates correct credentials |
-| Created By | Aarthi Tumu |
+| Created By | Aarthi Reddy Tumu |
 | Reviewed By | Naga Jyothi Dronamraju|
 | Version | 1.0 |
 | QA Tester’s Log | System authenticates correct credentials by Aarthi |
-| Tester's Name | Aarthi Tumu |
+| Tester's Name | Aarthi Reddy Tumu |
 | Date Tested | May 1, 2024 |
 | Test Case (Pass/Fail/Not Executed) | Pass |
 
 | S # | Prerequisites: | S # | Test Data |
 |-----|----------------|-----|-----------|
-| 1   | Access to Chrome Browser | 1   | Userid = amin |
-| 2   |                | 2   | Pass = password |
+| 1   | Access to Chrome Browser | 1   | Userid = admin |
+| 2   |                | 2   | Password = admin |
 
 Test Scenario: Verify on entering valid userid and password, the customer can login
 
