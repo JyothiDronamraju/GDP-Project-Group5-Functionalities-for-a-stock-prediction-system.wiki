@@ -8,8 +8,6 @@
 - Exploration of data preprocessing techniques and experimentation with different data splits by Vamshi.
 - Evaluation of model performance using various metrics and fine-tuning of algorithms by Aarthi.
 
-### Tasks Not Completed:
-- Collection of more diverse datasets from various sources was not completed due to ongoing efforts.
 
 ### Next Steps:
 - Continue collecting diverse datasets from various sources to enrich the training and testing datasets.
