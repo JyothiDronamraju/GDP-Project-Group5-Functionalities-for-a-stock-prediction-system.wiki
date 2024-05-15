@@ -1,4 +1,4 @@
-## Day 4 Iteration Plan:
+## Day 3 Iteration Plan:
 
 ### Completed Tasks:
 All tasks from the previous iteration have been successfully completed and demonstrated by the team members. 
