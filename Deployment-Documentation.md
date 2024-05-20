@@ -16,7 +16,7 @@ Pip: Developers install these dependencies via pip.
 
 ### Python Environment:
 
-The source code should be compatible with the Python version supported by Streamlit. Make sure your development environment matches the required Python version (3.12).
+The source code should be compatible with the Python version supported by pip. Make sure your development environment matches the required Python version (3.12).
 
 ### Dependencies:
 
@@ -31,13 +31,12 @@ Check for any additional dependencies required by your code and ensure they are 
    Before deploying, run your `server.py` locally to ensure it functions correctly. Use the following command in your terminal:
 
    ```bash
-   python app.py
+   python server.py
    ```
 
 3. **Choose a Deployment Platform:**
 
-   Decide where you want to deploy the Streamlit app. Options include cloud providers like AWS, Heroku, or Azure, or specialized hosting services like Streamlit Sharing.
-
+   Decide where you want to deploy the  Stock Prediction System app. 
 4. **Prepare Deployment Configuration:**
 
    Create any necessary configuration files for deployment, such as a `requirements.txt` file listing the Stock Prediction System app's dependencies. Ensure your configuration is compatible with your chosen deployment platform.
