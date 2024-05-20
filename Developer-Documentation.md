@@ -34,7 +34,7 @@
 2. Run the Flask application:
 
     ```bash
-    python sever.py
+    python app.py
     ```
 
 3. Access the web interface by opening a browser and navigating to the provided ngrok URL or localhost address.
