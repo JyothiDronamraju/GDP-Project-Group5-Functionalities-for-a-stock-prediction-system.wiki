@@ -5,6 +5,7 @@ This guide will walk you through how to interact with the System Deployment Docu
 ## Login Page
 
 Shows the login form for admins.
+
 <img src="https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/raw/main/images/image1.jpeg" alt="Login Page" width="400" height="300">
 
 
