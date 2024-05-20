@@ -28,10 +28,10 @@ Check for any additional dependencies required by your code and ensure they are 
 
 2. **Test Locally:**
    
-   Before deploying, run your `server.py` locally to ensure it functions correctly. Use the following command in your terminal:
+   Before deploying, run your `app.py` locally to ensure it functions correctly. Use the following command in your terminal:
 
    ```bash
-   python server.py
+   python app.py
    ```
 
 3. **Choose a Deployment Platform:**
