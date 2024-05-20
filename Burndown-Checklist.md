@@ -7,7 +7,7 @@
 3. **Functional Requirement 6.1:** 
 4. **Functional Requirement 8.1:** 
 
-For all the above mentioned functional requirements, refer to the [Test.py](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/Test.py).
+For all the above mentioned functional requirements, refer to the [test_app.py](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/blob/main/test_app.py).
 
 Other Functional Requirements **2.1**, **4.1**, **5.1**, **7.1**, **8.2**, **13.1**
 
