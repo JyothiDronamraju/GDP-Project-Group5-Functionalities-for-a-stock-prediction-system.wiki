@@ -114,6 +114,9 @@ _Link:[Click to view Developer Documentation](https://github.com/JyothiDronamraj
 ### Deployment Documentation:
 _Link:[Click to view Deployment Documentation](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/Deployment-Documentation)_
 
+### User Documentation:
+_Link:[Click to view User Documentation](https://github.com/JyothiDronamraju/GDP-Project-Group5-Functionalities-for-a-stock-prediction-system/wiki/User-Documentation)_
+
 
 ### Get Involved
 
