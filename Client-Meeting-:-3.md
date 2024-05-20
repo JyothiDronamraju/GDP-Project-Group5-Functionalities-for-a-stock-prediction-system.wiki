@@ -5,6 +5,7 @@
 - Varshitha Gunnala
 - Kelifa KC
 - Srinivas Peeka
+- Aarthi Reddy Tumu
 
 # Meeting Agenda
 
